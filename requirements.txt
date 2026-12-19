@@ -1,0 +1,11 @@
+# Developed with Python 3.13 and TensorFlow 2.22 (CPU). Lower bounds only.
+tensorflow>=2.16
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+seaborn
+pillow
+jupyter
+ipykernel

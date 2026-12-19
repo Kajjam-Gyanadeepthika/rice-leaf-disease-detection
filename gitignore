@@ -1,0 +1,18 @@
+# Dataset (provided by DataMites, not redistributed)
+rice_data/
+*.zip
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Large or optional model files
+rice_efficientnetb0.keras
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
