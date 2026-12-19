@@ -18,7 +18,7 @@ Capstone project **PRCP-1001** of the DataMites Certified Data Scientist program
 | Model comparison report | Step 18 (all models, production metrics, recommendation) |
 | Report on challenges faced | Final section (10 challenges with technique and reason) |
 
-Everything is in one notebook: [`Rice_Leaf_Disease_Detection(1).ipynb`](Rice_Leaf_Disease_Detection(1).ipynb).
+
 
 ## Dataset
 
